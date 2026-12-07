@@ -23,7 +23,9 @@
   .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 24px; }
   .card { display: block; text-decoration: none; color: inherit; border: 1px solid #e5e5e5; border-radius: 4px; overflow: hidden; background: #fff; }
   .card:hover { border-color: #999; }
-  .thumb { height: 150px; display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, #f2f2f2 0%, #e6e9ee 100%); font-family: Arial, Helvetica, sans-serif; font-size: 12px; letter-spacing: 0.22em; text-transform: uppercase; color: #888; text-align: center; padding: 0 16px; }
+  .thumb-images img { display: block; width: 100%; height: auto; }
+  .thumb-images.multi { display: grid; grid-template-columns: 1fr 1fr; }
+  .thumb-images.multi img { height: 100%; object-fit: cover; }
   .card-body { padding: 16px 18px 18px; }
   .card-body h3 { font-size: 19px; font-weight: 400; margin: 0 0 6px; line-height: 1.3; }
   .card-body p { font-family: Arial, Helvetica, sans-serif; font-size: 14px; color: #555; margin: 0 0 12px; }
@@ -41,7 +43,7 @@
   <h1>YOwen fait de la photographie</h1>
   <p class="subtitle">A319 Photography — Owen Cyr, Madawaska, Maine</p>
   <p class="bio">&ldquo;This is @YOwen&rsquo;s Photography account. If you want my ways of making my photos, dm me&rdquo;</p>
-  <p class="about">Photography from Madawaska and the Saint John Valley — streets, signs, sunsets, winter scenes, and the occasional airplane. These posts live on TikTok as photo slideshows and short videos; each card below links to the full post on TikTok.</p>
+  <p class="about">Photography from Madawaska and the Saint John Valley — streets, signs, sunsets, winter scenes, and the occasional airplane. Photos from my TikTok slideshows, hosted here on this site — click a card to see the full post on TikTok.</p>
   <a class="tiktok-btn" href="https://www.tiktok.com/@yowen.photographie" target="_blank" rel="noopener">Follow on TikTok — @yowen.photographie</a>
   <p class="stats">37 posts &middot; 34 photos &middot; 3 videos &middot; 18 followers &middot; 68 likes &middot; formerly @a319.photography</p>
 </header>
@@ -51,9 +53,7 @@
   <p class="grid-note">Most recent first — October 19, 2025 to November 27, 2026. Click a card to see the full slideshow or video on TikTok.</p>
   <div class="grid">
 
-    <a class="card" href="https://www.tiktok.com/@yowen.photographie/photo/7712921184647515405" target="_blank" rel="noopener">
-      <div class="thumb">Photo — View on TikTok</div>
-      <div class="card-body">
+    <a class="card" href="https://www.tiktok.com/@yowen.photographie/photo/7712921184647515405" target="_blank" rel="noopener"><div class="thumb-images multi"><img src="images/7712921184647515405-1.jpg" alt="Coffin St and Bridge St, Howland, Maine" loading="lazy"><img src="images/7712921184647515405-2.jpg" alt="Coffin St and Bridge St, Howland, Maine" loading="lazy"></div> <div class="card-body">
         <h3>Coffin St and Bridge St, Howland, Maine</h3>
         <p>Hammond Lumber Company yard at sunset/dusk — red-wrapped lumber stacks, company sign, trucks and buildings.</p>
         <div class="meta"><span class="tag">Streets &amp; Signs</span><span class="type">Photo</span> &middot; Nov 27, 2026 &middot; 117 views</div>
@@ -61,9 +61,7 @@
       </div>
     </a>
 
-    <a class="card" href="https://www.tiktok.com/@yowen.photographie/photo/7712914007308438797" target="_blank" rel="noopener">
-      <div class="thumb">Photo — View on TikTok</div>
-      <div class="card-body">
+    <a class="card" href="https://www.tiktok.com/@yowen.photographie/photo/7712914007308438797" target="_blank" rel="noopener"><div class="thumb-images"><img src="images/7712914007308438797-1.jpg" alt="Exit 187, Hogan Road, Interstate I-95, Bangor, Maine" loading="lazy"></div> <div class="card-body">
         <h3>Exit 187, Hogan Road, Interstate I-95, Bangor, Maine</h3>
         <p>Orange sunset sky over the highway, green overhead signs, rear of a car.</p>
         <div class="meta"><span class="tag">Streets &amp; Signs</span><span class="type">Photo</span> &middot; Nov 27, 2026 &middot; 442 views</div>
@@ -71,9 +69,7 @@
       </div>
     </a>
 
-    <a class="card" href="https://www.tiktok.com/@yowen.photographie/photo/7712913639019220237" target="_blank" rel="noopener">
-      <div class="thumb">Photo — View on TikTok</div>
-      <div class="card-body">
+    <a class="card" href="https://www.tiktok.com/@yowen.photographie/photo/7712913639019220237" target="_blank" rel="noopener"><div class="thumb-images"><img src="images/7712913639019220237-1.jpg" alt="Hatley Road, Belfast, Maine" loading="lazy"></div> <div class="card-body">
         <h3>Hatley Road, Belfast, Maine</h3>
         <p>Wet street corner, utility pole, Hatley Road sign, Bell / athenahealth signs, parked vans, overcast. Tagged &ldquo;Contains AI-generated media&rdquo; on TikTok.</p>
         <div class="meta"><span class="tag">Streets &amp; Signs</span><span class="type">Photo</span> &middot; Nov 27, 2026 &middot; 124 views</div>
@@ -81,9 +77,7 @@
       </div>
     </a>
 
-    <a class="card" href="https://www.tiktok.com/@yowen.photographie/photo/7690668267127590157" target="_blank" rel="noopener">
-      <div class="thumb">Photo — View on TikTok</div>
-      <div class="card-body">
+    <a class="card" href="https://www.tiktok.com/@yowen.photographie/photo/7690668267127590157" target="_blank" rel="noopener"><div class="thumb-images"><img src="images/7690668267127590157-1.jpg" alt="Maine 161-162 Sign, Cross Lake Twp, Maine" loading="lazy"></div> <div class="card-body">
         <h3>Maine 161-162 Sign, Cross Lake Twp, Maine</h3>
         <p>Autumn trees (red/yellow) and a road sign, from the grid thumbnail; subject from the caption.</p>
         <div class="meta"><span class="tag">Streets &amp; Signs</span><span class="type">Photo</span> &middot; Sep 28, 2026 &middot; 182 views</div>
@@ -91,9 +85,7 @@
       </div>
     </a>
 
-    <a class="card" href="https://www.tiktok.com/@yowen.photographie/photo/7690668077410700557" target="_blank" rel="noopener">
-      <div class="thumb">Photo — View on TikTok</div>
-      <div class="card-body">
+    <a class="card" href="https://www.tiktok.com/@yowen.photographie/photo/7690668077410700557" target="_blank" rel="noopener"><div class="thumb-images"><img src="images/7690668077410700557-1.jpg" alt="11th Avenue Cell Tower, Madawaska, Maine" loading="lazy"></div> <div class="card-body">
         <h3>11th Avenue Cell Tower, Madawaska, Maine</h3>
         <p>Cell/radio tower against a pink-purple sunset, autumn trees, grassy field.</p>
         <div class="meta"><span class="tag">Sunsets &amp; Skies</span><span class="type">Photo</span> &middot; Sep 28, 2026 &middot; 222 views</div>
@@ -101,9 +93,7 @@
       </div>
     </a>
 
-    <a class="card" href="https://www.tiktok.com/@yowen.photographie/photo/7648639148206624014" target="_blank" rel="noopener">
-      <div class="thumb">Photo — View on TikTok</div>
-      <div class="card-body">
+    <a class="card" href="https://www.tiktok.com/@yowen.photographie/photo/7648639148206624014" target="_blank" rel="noopener"><div class="thumb-images"><img src="images/7648639148206624014-1.jpg" alt="Idk" loading="lazy"></div> <div class="card-body">
         <h3>Idk</h3>
         <p>Rural green landscape — grass field, houses / a brick building, trees and hills under a cloudy sky. Tagged &ldquo;Contains AI-generated media&rdquo; on TikTok.</p>
         <div class="meta"><span class="tag">Landscapes</span><span class="type">Photo</span> &middot; Jun 7, 2026 &middot; 131 views</div>
@@ -111,9 +101,7 @@
       </div>
     </a>
 
-    <a class="card" href="https://www.tiktok.com/@yowen.photographie/photo/7648638836511165710" target="_blank" rel="noopener">
-      <div class="thumb">Photo — View on TikTok</div>
-      <div class="card-body">
+    <a class="card" href="https://www.tiktok.com/@yowen.photographie/photo/7648638836511165710" target="_blank" rel="noopener"><div class="thumb-images"><img src="images/7648638836511165710-1.jpg" alt="#FIFAWorldCup" loading="lazy"></div> <div class="card-body">
         <h3>#FIFAWorldCup</h3>
         <p>FIFA World Cup / Canada fan graphic — Canadian flag in the grid thumbnail; subject from the caption.</p>
         <div class="meta"><span class="tag">Fan Graphic</span><span class="type">Photo</span> &middot; Jun 7, 2026 &middot; 131 views</div>
@@ -121,9 +109,7 @@
       </div>
     </a>
 
-    <a class="card" href="https://www.tiktok.com/@yowen.photographie/photo/7640290837376552205" target="_blank" rel="noopener">
-      <div class="thumb">Photo — View on TikTok</div>
-      <div class="card-body">
+    <a class="card" href="https://www.tiktok.com/@yowen.photographie/photo/7640290837376552205" target="_blank" rel="noopener"><div class="thumb-images"><img src="images/7640290837376552205-1.jpg" alt="Canada Fan — FIFA World Cup" loading="lazy"></div> <div class="card-body">
         <h3>Canada Fan — FIFA World Cup</h3>
         <p>Canadian flag with confetti and a cheering crowd, overlaid graphic &ldquo;A319 Photography #58,183 Canada Fan&rdquo;. No caption on TikTok.</p>
         <div class="meta"><span class="tag">Fan Graphic</span><span class="type">Photo</span> &middot; May 15, 2026 &middot; 126 views</div>
@@ -131,9 +117,7 @@
       </div>
     </a>
 
-    <a class="card" href="https://www.tiktok.com/@yowen.photographie/photo/7637765519902379278" target="_blank" rel="noopener">
-      <div class="thumb">Photo — View on TikTok</div>
-      <div class="card-body">
+    <a class="card" href="https://www.tiktok.com/@yowen.photographie/photo/7637765519902379278" target="_blank" rel="noopener"><div class="thumb-images"><img src="images/7637765519902379278-1.jpg" alt="Ameriflight Beech 99 &amp; FedEx Cessna 208Bs, Presque Isle Intl" loading="lazy"></div> <div class="card-body">
         <h3>Ameriflight Beech 99 &amp; FedEx Cessna 208Bs, Presque Isle Intl</h3>
         <p>White/purple Ameriflight Beech 99 (N196WA) on the tarmac, a FedEx purple tail behind it, cloudy blue sky, forest. Caption truncated on TikTok.</p>
         <div class="meta"><span class="tag">Aviation</span><span class="type">Photo</span> &middot; May 9, 2026 &middot; 169 views</div>
@@ -141,9 +125,7 @@
       </div>
     </a>
 
-    <a class="card" href="https://www.tiktok.com/@yowen.photographie/video/7629869498681576734" target="_blank" rel="noopener">
-      <div class="thumb">Video — View on TikTok</div>
-      <div class="card-body">
+    <a class="card" href="https://www.tiktok.com/@yowen.photographie/video/7629869498681576734" target="_blank" rel="noopener"><div class="thumb-images"><img src="images/7629869498681576734-poster.jpg" alt="Edmundston, New Brunswick (video cover)" loading="lazy"></div> <div class="card-body">
         <h3>Edmundston, New Brunswick</h3>
         <p>Selfie video outdoors — blue sky, house and trees in the background.</p>
         <div class="meta"><span class="tag">Beyond Maine</span><span class="type">Video</span> &middot; Apr 17, 2026 &middot; 497 views</div>
@@ -151,9 +133,7 @@
       </div>
     </a>
 
-    <a class="card" href="https://www.tiktok.com/@yowen.photographie/photo/7596333983751851319" target="_blank" rel="noopener">
-      <div class="thumb">Photo — View on TikTok</div>
-      <div class="card-body">
+    <a class="card" href="https://www.tiktok.com/@yowen.photographie/photo/7596333983751851319" target="_blank" rel="noopener"><div class="thumb-images"><img src="images/7596333983751851319-1.jpg" alt="The Madawaska Turbine, Madawaska, Maine" loading="lazy"></div> <div class="card-body">
         <h3>The Madawaska Turbine, Madawaska, Maine</h3>
         <p>Transmission tower against an orange sunset above a road, from the grid thumbnail; subject from the caption.</p>
         <div class="meta"><span class="tag">Sunsets &amp; Skies</span><span class="type">Photo</span> &middot; Jan 17, 2026 &middot; 220 views</div>
@@ -161,9 +141,7 @@
       </div>
     </a>
 
-    <a class="card" href="https://www.tiktok.com/@yowen.photographie/video/7595760586604956941" target="_blank" rel="noopener">
-      <div class="thumb">Video — View on TikTok</div>
-      <div class="card-body">
+    <a class="card" href="https://www.tiktok.com/@yowen.photographie/video/7595760586604956941" target="_blank" rel="noopener"><div class="thumb-images"><img src="images/7595760586604956941-poster.jpg" alt="Let’s take pics !! — Autumn (video cover)" loading="lazy"></div> <div class="card-body">
         <h3>Let&rsquo;s take pics !! — Autumn</h3>
         <p>Bright autumn scene — large orange tree, yellow foliage, grass field, a blue sign, blue sky. No caption on TikTok; the most-viewed post.</p>
         <div class="meta"><span class="tag">Autumn</span><span class="type">Video</span> &middot; Jan 15, 2026 &middot; 1,081 views</div>
@@ -171,9 +149,7 @@
       </div>
     </a>
 
-    <a class="card" href="https://www.tiktok.com/@yowen.photographie/photo/7584126566641323277" target="_blank" rel="noopener">
-      <div class="thumb">Photo — View on TikTok</div>
-      <div class="card-body">
+    <a class="card" href="https://www.tiktok.com/@yowen.photographie/photo/7584126566641323277" target="_blank" rel="noopener"><div class="thumb-images"><img src="images/7584126566641323277-1.jpg" alt="North Woods Diner, Ashland, Maine" loading="lazy"></div> <div class="card-body">
         <h3>North Woods Diner, Ashland, Maine</h3>
         <p>Northwoods Diner building in snow — yellow siding / red brick, sign with a deer logo, snow on roof and ground, blue sky.</p>
         <div class="meta"><span class="tag">Winter in the Valley</span><span class="type">Photo</span> &middot; Dec 15, 2025 &middot; 163 views</div>
@@ -181,9 +157,7 @@
       </div>
     </a>
 
-    <a class="card" href="https://www.tiktok.com/@yowen.photographie/video/7583807889618259213" target="_blank" rel="noopener">
-      <div class="thumb">Video — View on TikTok</div>
-      <div class="card-body">
+    <a class="card" href="https://www.tiktok.com/@yowen.photographie/video/7583807889618259213" target="_blank" rel="noopener"><div class="thumb-images"><img src="images/7583807889618259213-poster.jpg" alt="ME-11 Winter Drive — Eagle Lake to Soldier Pond Road / ME-161 (video cover)" loading="lazy"></div> <div class="card-body">
         <h3>ME-11 Winter Drive — Eagle Lake to Soldier Pond Road / ME-161</h3>
         <p>A winter drive on ME-11, Eagle Lake to Soldier Pond Road / ME-161, to &ldquo;Let It Snow!&rdquo;; subject from the caption.</p>
         <div class="meta"><span class="tag">Winter in the Valley</span><span class="type">Video</span> &middot; Dec 14, 2025 &middot; 164 views</div>
@@ -191,9 +165,7 @@
       </div>
     </a>
 
-    <a class="card" href="https://www.tiktok.com/@yowen.photographie/photo/7582652477909011725" target="_blank" rel="noopener">
-      <div class="thumb">Photo — View on TikTok</div>
-      <div class="card-body">
+    <a class="card" href="https://www.tiktok.com/@yowen.photographie/photo/7582652477909011725" target="_blank" rel="noopener"><div class="thumb-images"><img src="images/7582652477909011725-1.jpg" alt="Snowy Roof at Inn of Acadia, Madawaska, Maine" loading="lazy"></div> <div class="card-body">
         <h3>Snowy Roof at Inn of Acadia, Madawaska, Maine</h3>
         <p>Large tan brick building with a snow-covered roof, snow-covered evergreen trees in the foreground, forested hills, clear blue sky.</p>
         <div class="meta"><span class="tag">Winter in the Valley</span><span class="type">Photo</span> &middot; Dec 11, 2025 &middot; 172 views</div>
@@ -201,9 +173,7 @@
       </div>
     </a>
 
-    <a class="card" href="https://www.tiktok.com/@yowen.photographie/photo/7578556758902230285" target="_blank" rel="noopener">
-      <div class="thumb">Photo — View on TikTok</div>
-      <div class="card-body">
+    <a class="card" href="https://www.tiktok.com/@yowen.photographie/photo/7578556758902230285" target="_blank" rel="noopener"><div class="thumb-images"><img src="images/7578556758902230285-1.jpg" alt="Madawaska River Road, T14-R5, Maine" loading="lazy"></div> <div class="card-body">
         <h3>Madawaska River Road, T14-R5, Maine</h3>
         <p>Red &ldquo;NO HUNTING PER SEVEN ISLANDS LAND CO.&rdquo; sign and a Harvest Notification sign, tied with pink/orange ribbons to thin trees, snow patches, forest floor.</p>
         <div class="meta"><span class="tag">Winter in the Valley</span><span class="type">Photo</span> &middot; Nov 30, 2025 &middot; 152 views</div>
@@ -211,9 +181,7 @@
       </div>
     </a>
 
-    <a class="card" href="https://www.tiktok.com/@yowen.photographie/photo/7575963649165036813" target="_blank" rel="noopener">
-      <div class="thumb">Photo — View on TikTok</div>
-      <div class="card-body">
+    <a class="card" href="https://www.tiktok.com/@yowen.photographie/photo/7575963649165036813" target="_blank" rel="noopener"><div class="thumb-images"><img src="images/7575963649165036813-1.jpg" alt="Sunrise — Airport Road, Frenchville, ME" loading="lazy"></div> <div class="card-body">
         <h3>Sunrise — Airport Road, Frenchville, ME</h3>
         <p>Vivid sunrise, teal-green to orange sky, silhouetted evergreen trees, snow-covered ground/road, utility poles and power lines.</p>
         <div class="meta"><span class="tag">Sunsets &amp; Skies</span><span class="type">Photo</span> &middot; Nov 23, 2025 &middot; 180 views</div>
@@ -221,9 +189,7 @@
       </div>
     </a>
 
-    <a class="card" href="https://www.tiktok.com/@yowen.photographie/photo/7571300023816736055" target="_blank" rel="noopener">
-      <div class="thumb">Photo — View on TikTok</div>
-      <div class="card-body">
+    <a class="card" href="https://www.tiktok.com/@yowen.photographie/photo/7571300023816736055" target="_blank" rel="noopener"><div class="thumb-images"><img src="images/7571300023816736055-1.jpg" alt="Lowe’s — Aroostook Centre Mall, Presque Isle, Maine" loading="lazy"></div> <div class="card-body">
         <h3>Lowe&rsquo;s — Aroostook Centre Mall, Presque Isle, Maine</h3>
         <p>Subject from the caption: Lowe&rsquo;s at Aroostook Centre Mall, Presque Isle. The photo did not load during the TikTok check.</p>
         <div class="meta"><span class="tag">Shops &amp; Places</span><span class="type">Photo</span> &middot; Nov 10, 2025 &middot; 201 views</div>
@@ -231,9 +197,7 @@
       </div>
     </a>
 
-    <a class="card" href="https://www.tiktok.com/@yowen.photographie/photo/7569003974016158989" target="_blank" rel="noopener">
-      <div class="thumb">Photo — View on TikTok</div>
-      <div class="card-body">
+    <a class="card" href="https://www.tiktok.com/@yowen.photographie/photo/7569003974016158989" target="_blank" rel="noopener"><div class="thumb-images"><img src="images/7569003974016158989-1.jpg" alt="Main Street, Bangor, ME" loading="lazy"></div> <div class="card-body">
         <h3>Main Street, Bangor, ME</h3>
         <p>Street scene; subject from the caption. The photo did not load during the TikTok check.</p>
         <div class="meta"><span class="tag">Streets &amp; Signs</span><span class="type">Photo</span> &middot; Nov 4, 2025 &middot; 179 views</div>
@@ -241,9 +205,7 @@
       </div>
     </a>
 
-    <a class="card" href="https://www.tiktok.com/@yowen.photographie/photo/7569002097761340727" target="_blank" rel="noopener">
-      <div class="thumb">Photo — View on TikTok</div>
-      <div class="card-body">
+    <a class="card" href="https://www.tiktok.com/@yowen.photographie/photo/7569002097761340727" target="_blank" rel="noopener"><div class="thumb-images"><img src="images/7569002097761340727-1.jpg" alt="McDonald’s — 441 Main St, Bangor, ME" loading="lazy"></div> <div class="card-body">
         <h3>McDonald&rsquo;s — 441 Main St, Bangor, ME</h3>
         <p>Large red Drive-Thru sign with golden arches, &ldquo;$5 MCCHICKEN MEAL DEAL&rdquo; board, yellow-striped awnings, blue sky, &ldquo;HIRING&rdquo; feather flag.</p>
         <div class="meta"><span class="tag">Shops &amp; Places</span><span class="type">Photo</span> &middot; Nov 4, 2025 &middot; 87 views</div>
@@ -251,9 +213,7 @@
       </div>
     </a>
 
-    <a class="card" href="https://www.tiktok.com/@yowen.photographie/photo/7568317202429005069" target="_blank" rel="noopener">
-      <div class="thumb">Photo — View on TikTok</div>
-      <div class="card-body">
+    <a class="card" href="https://www.tiktok.com/@yowen.photographie/photo/7568317202429005069" target="_blank" rel="noopener"><div class="thumb-images"><img src="images/7568317202429005069-1.jpg" alt="Magic Kingdom, Bay Lake, Florida" loading="lazy"></div> <div class="card-body">
         <h3>Magic Kingdom, Bay Lake, Florida</h3>
         <p>Magic Kingdom entrance arch/sign over a road, queue of cars, green tint, cloudy sky.</p>
         <div class="meta"><span class="tag">Beyond Maine</span><span class="type">Photo</span> &middot; Nov 2, 2025 &middot; 141 views</div>
@@ -261,9 +221,7 @@
       </div>
     </a>
 
-    <a class="card" href="https://www.tiktok.com/@yowen.photographie/photo/7568309118629399863" target="_blank" rel="noopener">
-      <div class="thumb">Photo — View on TikTok</div>
-      <div class="card-body">
+    <a class="card" href="https://www.tiktok.com/@yowen.photographie/photo/7568309118629399863" target="_blank" rel="noopener"><div class="thumb-images"><img src="images/7568309118629399863-1.jpg" alt="Van Buren Boat Launch — Saint John River, Van Buren, ME / Saint-Léonard, NB" loading="lazy"></div> <div class="card-body">
         <h3>Van Buren Boat Launch — Saint John River, Van Buren, ME / Saint-L&eacute;onard, NB</h3>
         <p>Boat launch on the Saint John River at the Van Buren, Maine / Saint-L&eacute;onard, NB border; subject from the caption.</p>
         <div class="meta"><span class="tag">Beyond Maine</span><span class="type">Photo</span> &middot; Nov 2, 2025 &middot; 146 views</div>
@@ -271,9 +229,7 @@
       </div>
     </a>
 
-    <a class="card" href="https://www.tiktok.com/@yowen.photographie/photo/7568166462439935245" target="_blank" rel="noopener">
-      <div class="thumb">Photo — View on TikTok</div>
-      <div class="card-body">
+    <a class="card" href="https://www.tiktok.com/@yowen.photographie/photo/7568166462439935245" target="_blank" rel="noopener"><div class="thumb-images"><img src="images/7568166462439935245-1.jpg" alt="Bird at North Station, Boston, MA" loading="lazy"></div> <div class="card-body">
         <h3>Bird at North Station, Boston, MA</h3>
         <p>A pigeon on concrete pavement, grey/blue with a pink/purple neck. Location on TikTok: McDonald&rsquo;s – North Station, Boston.</p>
         <div class="meta"><span class="tag">Beyond Maine</span><span class="type">Photo</span> &middot; Nov 2, 2025 &middot; 32 views</div>
@@ -281,9 +237,7 @@
       </div>
     </a>
 
-    <a class="card" href="https://www.tiktok.com/@yowen.photographie/photo/7568164536251976974" target="_blank" rel="noopener">
-      <div class="thumb">Photo — View on TikTok</div>
-      <div class="card-body">
+    <a class="card" href="https://www.tiktok.com/@yowen.photographie/photo/7568164536251976974" target="_blank" rel="noopener"><div class="thumb-images"><img src="images/7568164536251976974-1.jpg" alt="Downtown, Bangor, Maine" loading="lazy"></div> <div class="card-body">
         <h3>Downtown, Bangor, Maine</h3>
         <p>Green highway signs, brick buildings, a church/clock tower, autumn trees, green traffic lights.</p>
         <div class="meta"><span class="tag">Streets &amp; Signs</span><span class="type">Photo</span> &middot; Nov 2, 2025 &middot; 220 views</div>
@@ -291,9 +245,7 @@
       </div>
     </a>
 
-    <a class="card" href="https://www.tiktok.com/@yowen.photographie/photo/7568160069179821325" target="_blank" rel="noopener">
-      <div class="thumb">Photo — View on TikTok</div>
-      <div class="card-body">
+    <a class="card" href="https://www.tiktok.com/@yowen.photographie/photo/7568160069179821325" target="_blank" rel="noopener"><div class="thumb-images multi"><img src="images/7568160069179821325-1.jpg" alt="2021 vs 2025 — 170 Main St, Madawaska, Maine" loading="lazy"><img src="images/7568160069179821325-2.jpg" alt="2021 vs 2025 — 170 Main St, Madawaska, Maine" loading="lazy"></div> <div class="card-body">
         <h3>2021 vs 2025 — 170 Main St, Madawaska, Maine</h3>
         <p>2021 vs 2025 comparison of 170 Main St, Madawaska; subject from the caption.</p>
         <div class="meta"><span class="tag">Streets &amp; Signs</span><span class="type">Photo</span> &middot; Nov 2, 2025 &middot; 289 views</div>
@@ -301,9 +253,7 @@
       </div>
     </a>
 
-    <a class="card" href="https://www.tiktok.com/@yowen.photographie/photo/7567945244604386574" target="_blank" rel="noopener">
-      <div class="thumb">Photo — View on TikTok</div>
-      <div class="card-body">
+    <a class="card" href="https://www.tiktok.com/@yowen.photographie/photo/7567945244604386574" target="_blank" rel="noopener"><div class="thumb-images"><img src="images/7567945244604386574-1.jpg" alt="Gulf of Maine View from Cadillac Mountain, Bar Harbor, Maine" loading="lazy"></div> <div class="card-body">
         <h3>Gulf of Maine View from Cadillac Mountain, Bar Harbor, Maine</h3>
         <p>Subject from the caption: Gulf of Maine view from Cadillac Mountain, Bar Harbor. The photo did not load during the TikTok check.</p>
         <div class="meta"><span class="tag">Landscapes</span><span class="type">Photo</span> &middot; Nov 1, 2025 &middot; 83 views</div>
@@ -311,9 +261,7 @@
       </div>
     </a>
 
-    <a class="card" href="https://www.tiktok.com/@yowen.photographie/photo/7567939487821466893" target="_blank" rel="noopener">
-      <div class="thumb">Photo — View on TikTok</div>
-      <div class="card-body">
+    <a class="card" href="https://www.tiktok.com/@yowen.photographie/photo/7567939487821466893" target="_blank" rel="noopener"><div class="thumb-images"><img src="images/7567939487821466893-1.jpg" alt="Exit 77 — Grand-Sault, Saint-André, Grand Falls, NB" loading="lazy"></div> <div class="card-body">
         <h3>Exit 77 — Grand-Sault, Saint-Andr&eacute;, Grand Falls, NB</h3>
         <p>Green highway exit sign &ldquo;77, Grand-Sault / Grand Falls Centre, Saint-Andr&eacute;&rdquo;, grassy embankment, evergreen trees, blue sky. Owen&rsquo;s note on TikTok: the original was blurry, so he used Picsart to make the sign clearer.</p>
         <div class="meta"><span class="tag">Streets &amp; Signs</span><span class="type">Photo</span> &middot; Nov 1, 2025 &middot; 148 views</div>
@@ -321,9 +269,7 @@
       </div>
     </a>
 
-    <a class="card" href="https://www.tiktok.com/@yowen.photographie/photo/7567934285311659278" target="_blank" rel="noopener">
-      <div class="thumb">Photo — View on TikTok</div>
-      <div class="card-body">
+    <a class="card" href="https://www.tiktok.com/@yowen.photographie/photo/7567934285311659278" target="_blank" rel="noopener"><div class="thumb-images"><img src="images/7567934285311659278-1.jpg" alt="Larry’s One Stop, Madawaska, Maine" loading="lazy"></div> <div class="card-body">
         <h3>Larry&rsquo;s One Stop, Madawaska, Maine</h3>
         <p>Subject from the caption: Larry&rsquo;s One Stop store, Madawaska. The photo did not load during the TikTok check.</p>
         <div class="meta"><span class="tag">Shops &amp; Places</span><span class="type">Photo</span> &middot; Nov 1, 2025 &middot; 140 views</div>
@@ -331,9 +277,7 @@
       </div>
     </a>
 
-    <a class="card" href="https://www.tiktok.com/@yowen.photographie/photo/7567931497001389325" target="_blank" rel="noopener">
-      <div class="thumb">Photo — View on TikTok</div>
-      <div class="card-body">
+    <a class="card" href="https://www.tiktok.com/@yowen.photographie/photo/7567931497001389325" target="_blank" rel="noopener"><div class="thumb-images"><img src="images/7567931497001389325-1.jpg" alt="Subway, Presque Isle, Maine" loading="lazy"></div> <div class="card-body">
         <h3>Subway, Presque Isle, Maine</h3>
         <p>Subject from the caption: Subway restaurant, Presque Isle. The photo did not load during the TikTok check.</p>
         <div class="meta"><span class="tag">Shops &amp; Places</span><span class="type">Photo</span> &middot; Nov 1, 2025 &middot; 169 views</div>
@@ -341,9 +285,7 @@
       </div>
     </a>
 
-    <a class="card" href="https://www.tiktok.com/@yowen.photographie/photo/7567925997153160462" target="_blank" rel="noopener">
-      <div class="thumb">Photo — View on TikTok</div>
-      <div class="card-body">
+    <a class="card" href="https://www.tiktok.com/@yowen.photographie/photo/7567925997153160462" target="_blank" rel="noopener"><div class="thumb-images"><img src="images/7567925997153160462-1.jpg" alt="Walmart #1924, Presque Isle, Maine" loading="lazy"></div> <div class="card-body">
         <h3>Walmart #1924, Presque Isle, Maine</h3>
         <p>Subject from the caption: Walmart #1924, Presque Isle. The photo did not load during the TikTok check.</p>
         <div class="meta"><span class="tag">Shops &amp; Places</span><span class="type">Photo</span> &middot; Nov 1, 2025 &middot; 35 views</div>
@@ -351,9 +293,7 @@
       </div>
     </a>
 
-    <a class="card" href="https://www.tiktok.com/@yowen.photographie/photo/7567925512320863502" target="_blank" rel="noopener">
-      <div class="thumb">Photo — View on TikTok</div>
-      <div class="card-body">
+    <a class="card" href="https://www.tiktok.com/@yowen.photographie/photo/7567925512320863502" target="_blank" rel="noopener"><div class="thumb-images"><img src="images/7567925512320863502-1.jpg" alt="Tim Hortons, Presque Isle, Maine" loading="lazy"></div> <div class="card-body">
         <h3>Tim Hortons, Presque Isle, Maine</h3>
         <p>Subject from the caption: Tim Hortons, Presque Isle. The photo did not load during the TikTok check.</p>
         <div class="meta"><span class="tag">Shops &amp; Places</span><span class="type">Photo</span> &middot; Nov 1, 2025 &middot; 161 views</div>
@@ -361,9 +301,7 @@
       </div>
     </a>
 
-    <a class="card" href="https://www.tiktok.com/@yowen.photographie/photo/7567924184957979917" target="_blank" rel="noopener">
-      <div class="thumb">Photo — View on TikTok</div>
-      <div class="card-body">
+    <a class="card" href="https://www.tiktok.com/@yowen.photographie/photo/7567924184957979917" target="_blank" rel="noopener"><div class="thumb-images"><img src="images/7567924184957979917-1.jpg" alt="Main Street, Bangor, Maine" loading="lazy"></div> <div class="card-body">
         <h3>Main Street, Bangor, Maine</h3>
         <p>Street scene; subject from the caption. A second Main Street post, dated Nov 1 rather than Nov 4. The photo did not load during the TikTok check.</p>
         <div class="meta"><span class="tag">Streets &amp; Signs</span><span class="type">Photo</span> &middot; Nov 1, 2025 &middot; 152 views</div>
@@ -371,9 +309,7 @@
       </div>
     </a>
 
-    <a class="card" href="https://www.tiktok.com/@yowen.photographie/photo/7567923694274645303" target="_blank" rel="noopener">
-      <div class="thumb">Photo — View on TikTok</div>
-      <div class="card-body">
+    <a class="card" href="https://www.tiktok.com/@yowen.photographie/photo/7567923694274645303" target="_blank" rel="noopener"><div class="thumb-images"><img src="images/7567923694274645303-1.jpg" alt="Welcome to Presque Isle Sign, Presque Isle, Maine" loading="lazy"></div> <div class="card-body">
         <h3>Welcome to Presque Isle Sign, Presque Isle, Maine</h3>
         <p>Subject from the caption: Welcome to Presque Isle sign. The photo did not load during the TikTok check.</p>
         <div class="meta"><span class="tag">Streets &amp; Signs</span><span class="type">Photo</span> &middot; Nov 1, 2025 &middot; 270 views</div>
@@ -381,9 +317,7 @@
       </div>
     </a>
 
-    <a class="card" href="https://www.tiktok.com/@yowen.photographie/photo/7567923077087038734" target="_blank" rel="noopener">
-      <div class="thumb">Photo — View on TikTok</div>
-      <div class="card-body">
+    <a class="card" href="https://www.tiktok.com/@yowen.photographie/photo/7567923077087038734" target="_blank" rel="noopener"><div class="thumb-images"><img src="images/7567923077087038734-1.jpg" alt="The Acadian Star, Madawaska, Maine" loading="lazy"></div> <div class="card-body">
         <h3>The Acadian Star, Madawaska, Maine</h3>
         <p>Subject from the caption: The Acadian Star, Madawaska. The photo did not load during the TikTok check.</p>
         <div class="meta"><span class="tag">Shops &amp; Places</span><span class="type">Photo</span> &middot; Nov 1, 2025 &middot; 171 views</div>
@@ -391,9 +325,7 @@
       </div>
     </a>
 
-    <a class="card" href="https://www.tiktok.com/@yowen.photographie/photo/7567922780046413069" target="_blank" rel="noopener">
-      <div class="thumb">Photo — View on TikTok</div>
-      <div class="card-body">
+    <a class="card" href="https://www.tiktok.com/@yowen.photographie/photo/7567922780046413069" target="_blank" rel="noopener"><div class="thumb-images"><img src="images/7567922780046413069-1.jpg" alt="Northern Aroostook Regional Airport, Frenchville, Maine" loading="lazy"></div> <div class="card-body">
         <h3>Northern Aroostook Regional Airport, Frenchville, Maine</h3>
         <p>Subject from the caption: Northern Aroostook Regional Airport, Frenchville. The photo did not load during the TikTok check.</p>
         <div class="meta"><span class="tag">Aviation</span><span class="type">Photo</span> &middot; Nov 1, 2025 &middot; 136 views</div>
@@ -401,9 +333,7 @@
       </div>
     </a>
 
-    <a class="card" href="https://www.tiktok.com/@yowen.photographie/photo/7567922553143004471" target="_blank" rel="noopener">
-      <div class="thumb">Photo — View on TikTok</div>
-      <div class="card-body">
+    <a class="card" href="https://www.tiktok.com/@yowen.photographie/photo/7567922553143004471" target="_blank" rel="noopener"><div class="thumb-images"><img src="images/7567922553143004471-1.jpg" alt="Circle K / Irving / Dunkin’ Donuts, Presque Isle, Maine" loading="lazy"></div> <div class="card-body">
         <h3>Circle K / Irving / Dunkin&rsquo; Donuts, Presque Isle, Maine</h3>
         <p>Subject from the caption: Circle K / Irving / Dunkin&rsquo; Donuts, Presque Isle. The photo did not load during the TikTok check.</p>
         <div class="meta"><span class="tag">Shops &amp; Places</span><span class="type">Photo</span> &middot; Nov 1, 2025 &middot; 129 views</div>
@@ -411,9 +341,7 @@
       </div>
     </a>
 
-    <a class="card" href="https://www.tiktok.com/@yowen.photographie/photo/7563035314072177975" target="_blank" rel="noopener">
-      <div class="thumb">Photo — View on TikTok</div>
-      <div class="card-body">
+    <a class="card" href="https://www.tiktok.com/@yowen.photographie/photo/7563035314072177975" target="_blank" rel="noopener"><div class="thumb-images"><img src="images/7563035314072177975-1.jpg" alt="Long Lake, Sinclair, Maine" loading="lazy"></div> <div class="card-body">
         <h3>Long Lake, Sinclair, Maine</h3>
         <p>Lake landscape; subject from the caption. The oldest post. The photo did not load during the TikTok check.</p>
         <div class="meta"><span class="tag">Landscapes</span><span class="type">Photo</span> &middot; Oct 19, 2025 &middot; 14 views</div>

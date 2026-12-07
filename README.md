@@ -8,7 +8,9 @@ TikTok post, linking out to TikTok.
 ## Files
 
 - `index.html` — single-file site, self-contained CSS in `<style>`.
-  No external images, no downloaded TikTok images, no JavaScript.
+  Gallery cards show the downloaded photos hosted in `images/`.
+  No JavaScript.
+- `images/` — 39 downloaded photos/posters (see "Photos" below).
 
 ## Source
 
@@ -22,10 +24,34 @@ TikTok post, linking out to TikTok.
   recent first, Oct 19, 2025 to Nov 27, 2026.
 - 37 posts total: 34 photo posts (slideshows/carousels) and 3 videos.
 
+## Photos
+
+Downloaded Dec 7, 2026 from Owen's own TikTok posts (@yowen.photographie),
+at his request — the site now hosts the actual photos, not just links.
+
+- 39 image files downloaded, 33 MB total, in `images/<post-id>-<n>.jpg`
+  (video posts use `images/<post-id>-poster.jpg`, the video's cover image).
+- 37/37 posts have at least 1 local image; 0 failures, 0 stock photos used.
+- 2 posts had 2 slideshow images each (Nov 27, 2026 Howland; Nov 2, 2025
+  "2021 vs 2025 — 170 Main St, Madawaska") — both images show side by side
+  in their card.
+- 3 video posts (#10 Edmundston, #12 "Let's take pics !!", #14 ME-11 winter
+  drive) show their cover/poster image; the videos themselves were not
+  downloaded. Clicking a video card still opens the video on TikTok.
+- Method: each TikTok post page was fetched with curl (mobile User-Agent —
+  the desktop page returns a shell with no photo data), the
+  `imagePost.images[].imageURL.urlList[0]` URLs were parsed from the page's
+  `__UNIVERSAL_DATA_FOR_REHYDRATION__` JSON, and each image was downloaded
+  and verified as a real JPEG. The signed TikTok CDN URLs expire, but the
+  downloaded files are local now, so the site no longer depends on them.
+- One photo was visually spot-checked (Presque Isle aircraft spotting,
+  Ameriflight Beech 99 N196WA with FedEx tails) and matches its caption.
+
 ## How the site works
 
-- The site does **not** host the photos. Each card links to the exact
-  TikTok post URL, so visitors see the full slideshow or video on TikTok.
+- Each card shows the post's photo(s) hosted in `images/` and links to the
+  exact TikTok post URL, so visitors can see the full slideshow or video
+  on TikTok.
 - Cards show: title (post caption/location), date, view count, type
   (Photo / Video), and a short category tag (Streets & Signs, Sunsets &
   Skies, Winter in the Valley, Aviation, Shops & Places, Beyond Maine,
@@ -63,6 +89,7 @@ TikTok post, linking out to TikTok.
 
 ## Publishing
 
-Ready for GitHub Pages publishing. Not yet published — no repo was
-created and nothing was pushed to GitHub as part of building these
-files.
+Ready for GitHub Pages re-publishing with the new `images/` folder included.
+The live site (published Dec 7, 2026) still shows the old link-only version
+until the updated files are pushed — no repo changes were made as part of
+this download work.
